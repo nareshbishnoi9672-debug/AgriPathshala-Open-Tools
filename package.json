@@ -1,0 +1,1 @@
+{"name":"agripathshala-open-tools","version":"1.0.0","private":true,"description":"Bilingual open-source agriculture calculators","license":"MIT","scripts":{"test":"node --test tests/*.test.js"},"engines":{"node":">=18"}}
